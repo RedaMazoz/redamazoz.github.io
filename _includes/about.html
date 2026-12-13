@@ -20,7 +20,22 @@ ol > li::marker {
     text-align : left;
     font-size: 60px;
 }
+.yt-crop {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+}
 
+.yt-crop iframe {
+  position: absolute;
+  top: -60px;
+  left: 0;
+  width: 100%;
+  height: calc(100% + 120px);
+  border: 0;
+}
+    
     @media only screen and (max-width: 600px)
     {
         .user-left {
@@ -33,7 +48,7 @@ ol > li::marker {
 <div class="user-details">
   <h1> My Expertise </h1>
   <h4 style="text-align: center; font-size: 1.1 rem;">I work with studios and indie developers to build robust gameplay systems, reliable multiplayer experiences, and technical solutions that turn game ideas into polished, unforgettable moments.</h4>
-    <center><iframe width="100%" height="560px" src="https://www.youtube-nocookie.com/embed/XyU0LtPlwwo?si=HMwgyHWqcDblI2qa&amp;controls=0" title="Interview" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin"></iframe></center>
+    <div class="yt-crop"><center><iframe width="100%" height="560px" src="https://www.youtube-nocookie.com/embed/XyU0LtPlwwo?si=HMwgyHWqcDblI2qa&amp;controls=0" title="Interview" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin"></iframe></center></div>
 </div>
   <div class="user">
     <div class="tech">
