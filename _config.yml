@@ -1,12 +1,12 @@
 # Site settings
-title: Reda Mazoz Portfolio Website
-description: A blog about Reda Mazoz Projects and Resume
+title: Reda Mazoz | Online & Gameplay Programmer
+description: I work with studios and indie game developers to build robust gameplay systems, reliable multiplayer experiences, and technical solutions that turn game ideas into polished, joyful game moments.
 # baseurl: "/particle" # the subpath of your site, e.g. /blog
 # url: "https://tensadev.github.io" # the base hostname & protocol for your site e.g. http://willianjusten.com.br
 
 # User settings
 username: Reda Mazoz
-user_description: Passionate about Maths, Gameplay Developer and Desktop Apps Maker.
+user_description: Passionate about public speaking, gameplay programming and build unique desktop apps.
 user_title: Gameplay Developer
 email: reda.mazoz@outlook.com
 twitter_username: TensaDev
